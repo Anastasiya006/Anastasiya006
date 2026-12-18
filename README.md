@@ -3,8 +3,7 @@ hey, i'm anastasiya 👋
 
 3a computer engineering @ university of waterloo
 
-currently swe @ shopify  
-prev @ food mamba (swe), kaidu.ai (embedded)
+prev @ shopify (swe), @ food mamba (swe), kaidu.ai (embedded)
 
 building across software, hardware, and everything in between.
 
